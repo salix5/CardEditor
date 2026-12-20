@@ -1,5 +1,6 @@
 #!/bin/bash
 set -euo pipefail
+cd -- "$(dirname -- "$0")" || exit 1
 VERSION="v1.11.1"
 curl -q --fail --ssl-revoke-best-effort --retry 2 --connect-timeout 10 -L -O "https://github.com/salix5/ygopro/releases/download/${VERSION}/YGOPro-${VERSION}-x64.tar.gz"
 tar -xzf "YGOPro-${VERSION}-x64.tar.gz"
