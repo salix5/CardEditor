@@ -8,6 +8,7 @@ rm "YGOPro-${VERSION}-x64.tar.gz"
 
 rm -rf WindBot
 curl -q --fail --ssl-revoke-best-effort --retry 2 --connect-timeout 10 -L https://github.com/salix5/windbot/releases/latest/download/WindBot.tar.gz | tar -xzf -
+rm -rf Bot.exe
 
 curl -q --fail --ssl-revoke-best-effort --retry 2 --connect-timeout 10 --create-dirs --output-dir "textures" -L -O "https://github.com/salix5/ygopro/releases/latest/download/lim_credit.png"
 mkdir -p deck
